@@ -1,0 +1,17 @@
+# Local .terraform directories
+**/.terraform/*
+
+# Archivos de estado (Tienen info sensible en texto plano)
+*.tfstate
+*.tfstate.*
+
+# Archivos de variables con credenciales reales
+*.tfvars
+
+# Crash logs
+crash.log
+
+# Ignorar las imágenes de discos pesadas de GCP si se arrastran por error
+*.raw
+*.qcow2
+*.vmdk
